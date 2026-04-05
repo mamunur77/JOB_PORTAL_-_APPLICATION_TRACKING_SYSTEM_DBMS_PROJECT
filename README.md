@@ -4,8 +4,6 @@ A fully normalized relational database design for a Job Portal and Application T
 
 ## 📋 Project Overview
 
-## 📌 Project Overview
-
 In today's competitive job market, both job seekers and employers face significant challenges in efficiently managing the recruitment process. Traditional hiring methods — relying on manual applications, paper-based tracking, and disconnected communication channels — are time-consuming, error-prone, and lack scalability.
 
 The **Job Portal & Application Tracking System** is a comprehensive database-driven platform that addresses these challenges by providing:
